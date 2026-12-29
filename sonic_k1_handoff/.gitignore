@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Hugging Face cache
+.cache/
+
+# Simulation outputs
+runs/
+logs/
+
+# Archives
+*.tar.gz
+*.zip
+
+# Environment variables
+.env
+
+# Operating system
+.DS_Store
+Thumbs.db

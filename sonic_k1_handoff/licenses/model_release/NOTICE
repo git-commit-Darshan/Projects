@@ -1,0 +1,21 @@
+SONIC-K1 model weights
+Copyright (c) 2026 Kyrylo Kolesnichenko, ATR Lab.
+Licensed under CC BY-NC 4.0 (https://creativecommons.org/licenses/by-nc/4.0/).
+
+Training data includes Motion Data by Bones Studio (https://bones.studio/).
+Use of the underlying dataset is subject to the BONES Motion Capture Dataset License Agreement.
+No Bones-SEED motion data, raw or retargeted, is included in this distribution. The code repository's sample motions
+are robot trajectories recorded from SONIC-K1 in simulation, not motion capture data.
+
+Trained with code from NVIDIA GR00T-WholeBodyControl (SONIC), Apache License 2.0,
+Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES.
+These weights were trained from scratch and contain no NVIDIA model weights. For reference only:
+the upstream repository distributes NVIDIA's own checkpoints under the NVIDIA Open Model License
+(https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-open-model-license/).
+
+Robot model: Booster K1 (BoosterRobotics/booster_assets), BSD 3-Clause License,
+Copyright (c) 2025, BoosterRobotics.
+
+v1.0 has been run on a physical Booster K1 by the author; this is not a safety certification.
+Provided "as is" for non-commercial research and education.
+Not for use in hazardous or safety-critical settings.
